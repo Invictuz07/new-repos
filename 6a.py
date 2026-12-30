@@ -1,0 +1,5 @@
+str=input(" Enter your string : ")
+ch=len(str)
+wrd=len(str.split())
+print("The number of characters in your string  are ",ch)
+print("The number of words in your  string are  ",wrd )
